@@ -6,7 +6,7 @@ One-click, **cross-platform** install of [**Dub Studio**](https://github.com/tim
 <a href="https://pinokio.co/item?uri=https://github.com/timoncool/dub-studio-pinokio"><img src="https://img.shields.io/badge/🚀_Install_on-Pinokio-7c3aed?style=for-the-badge" alt="Install on Pinokio"></a>
 <a href="https://beta.pinokio.co/apps/github-com-timoncool-dub-studio-pinokio"><img src="https://img.shields.io/badge/📂_Open_in-Pinokio-6d28d9?style=for-the-badge" alt="Open in Pinokio"></a>
 <a href="https://github.com/timoncool/dub-studio"><img src="https://img.shields.io/badge/App-source-24292e?style=for-the-badge&logo=github" alt="App source"></a>
-<a href="https://dalink.to/nerual_dreming"><img src="https://img.shields.io/badge/💖_Donate-ff4d6d?style=for-the-badge" alt="Donate"></a>
+<a href="DONATE.md"><img src="https://img.shields.io/badge/💖_Donate-ff4d6d?style=for-the-badge" alt="Donate"></a>
 </p>
 
 ![Pinokio](https://img.shields.io/badge/Pinokio-launcher-7c3aed?style=flat-square)
@@ -69,4 +69,11 @@ ASR runs on `onnxruntime-gpu` (NVIDIA/CPU on Win/Linux) or `onnxruntime` (macOS)
 
 Built by **[Nerual Dreming](https://t.me/nerual_dreming)** — founder of [ArtGeneration.me](https://artgeneration.me). Channel **[Нейро-Софт](https://t.me/neuroport)** — portable AI builds.
 
-I make local AI tools for free — no cloud, no subscriptions. Donations help me keep building: **[Card / PayPal](https://dalink.to/nerual_dreming)** · **[Boosty](https://boosty.to/neuro_art)** · see [DONATE.md](DONATE.md) for crypto. Thank you! 🙏
+<!-- donate:start -->
+<p>
+<a href="https://app.lava.top/timoncool"><img src=".github/donate/en-lava-button-7bb523e7.svg" alt="From any country, including China. One-time donation · Monthly support. Visa · Mastercard · Apple Pay · PayPal · JCB · Diners Club · Discover · PIX · SEPA · iDEAL / Wero · Bancontact · MB WAY · Mir · SBP" width="450"></a>&nbsp;&nbsp;<a href="https://boosty.to/neuro_art"><img src=".github/donate/en-boosty-button-024a53dd.svg" alt="From Russia, Belarus or CIS. Monthly subscription. Visa / Mastercard from any country (USD, EUR) · Russian cards (Mir) · SBP · SberPay" width="370"></a>
+</p>
+<p>
+<a href="DONATE.md"><b>All the ways to support, with instructions</b></a> · <a href="https://timoncool.github.io/YuE2-Studio/donate.html">on the site</a>
+</p>
+<!-- donate:end -->
